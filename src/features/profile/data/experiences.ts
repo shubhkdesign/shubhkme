@@ -28,7 +28,7 @@ const INLINE3_POSITIONS: Record<ProfileMode, ExperiencePosition> = {
 
 - Developed Next.js and Payload CMS sites from Figma designs, communicating directly with clients and collaborating with designers: [inline3media.com](https://inline3media.com), [studioraredesign.com](https://studioraredesign.com), [rouseopenstudio.in](https://rouseopenstudio.in), [yc-design.in](https://yc-design.in) and [studio11.in](https://studio11.in).
 - Built CMS-editable pages, SEO and sitemaps, GSAP animations, Leaflet maps and a Three.js 3D motorcycle viewer for an internal client project.
-- Deployed the sites on AWS (EC2, Lightsail, S3, Lambda) and Vercel; most score 95 on Lighthouse.
+- Deployed the sites on AWS (EC2, Lightsail, S3) and Vercel; most score 95 on Lighthouse.
 
 **Shopify e-commerce storefronts**
 
